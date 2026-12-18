@@ -1,0 +1,8 @@
+model,method,em,source_url
+PaLM-62B,ReAct-Tuning,32.6,https://arxiv.org/html/2310.01444v3#S4.T2.fig1.2.1.7.3
+PaLM-8B,ReAct-Tuning,25.0,https://arxiv.org/html/2310.01444v3#S4.T2.fig1.2.1.9.3
+Llama-7B,ReAct-Tuning,28.2,https://arxiv.org/html/2310.01444v3#S4.T2.fig1.2.1.11.3
+Llama-7B,LTC(single-agent monologue),31.0,https://arxiv.org/html/2310.01444v3#S4.T2.fig1.2.1.12.2
+,LTC(multi-agent dialogue),33.2,https://arxiv.org/html/2310.01444v3#S4.T2.fig1.2.1.13.3
+Llama2-13B,ReAct-Tuning,33.8,https://arxiv.org/html/2310.01444v3#S4.T2.fig1.2.1.14.3
+Llama2-13B,LTC(multi-agent dialogue),35.8,https://arxiv.org/html/2310.01444v3#S4.T2.fig1.2.1.15.2
