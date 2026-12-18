@@ -1,0 +1,18 @@
+{
+  "name": "ava-hotpotqa-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Check a HotpotQA citation against seven published table rows with AntV AVA",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test test/audit.test.mjs",
+    "profile": "node profile.mjs",
+    "multi": "node check.mjs",
+    "single": "node check.mjs --single"
+  },
+  "dependencies": {
+    "@antv/ava": "4.0.7"
+  }
+}
